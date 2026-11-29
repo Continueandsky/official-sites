@@ -1,0 +1,10 @@
+{
+  "version": "2026.11.29",
+  "entries": [
+    { "name": "飞书", "aliases": ["飞书", "feishu", "lark"], "url": "https://www.feishu.cn" },
+    { "name": "GitHub", "aliases": ["github"], "url": "https://github.com" },
+    { "name": "Steam", "aliases": ["steam", "蒸汽平台"], "url": "https://store.steampowered.com" },
+    { "name": "淘宝", "aliases": ["淘宝", "taobao"], "url": "https://www.taobao.com" },
+    { "name": "12306", "aliases": ["12306", "铁路12306"], "url": "https://www.12306.cn" }
+  ]
+}
