@@ -5,8 +5,7 @@
     { "name": "GitHub", "aliases": ["github"], "url": "https://github.com" },
     { "name": "Steam", "aliases": ["steam", "蒸汽平台"], "url": "https://store.steampowered.com" },
     { "name": "淘宝", "aliases": ["淘宝", "taobao"], "url": "https://www.taobao.com" },
-    { "name": "12306", "aliases": ["12306", "铁路12306"], "url": "https://www.12306.cn" }
+    { "name": "12306", "aliases": ["12306", "铁路12306"], "url": "https://www.12306.cn" },
     { "name": "测试品牌", "aliases": ["测试品牌"], "url": "https://example.com" }
-
   ]
 }
