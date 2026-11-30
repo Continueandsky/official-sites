@@ -1,11 +1,4065 @@
 {
-  "version": "2026.11.29",
+  "version": "2026.11.30",
+  "exportedAt": "2026-11-30T04:33:16.013Z",
+  "note": "官网直达 · 全量内置清单，可直接作为 GitHub 远程清单",
   "entries": [
-    { "name": "飞书", "aliases": ["飞书", "feishu", "lark"], "url": "https://www.feishu.cn" },
-    { "name": "GitHub", "aliases": ["github"], "url": "https://github.com" },
-    { "name": "Steam", "aliases": ["steam", "蒸汽平台"], "url": "https://store.steampowered.com" },
-    { "name": "淘宝", "aliases": ["淘宝", "taobao"], "url": "https://www.taobao.com" },
-    { "name": "12306", "aliases": ["12306", "铁路12306"], "url": "https://www.12306.cn" },
-    { "name": "测试品牌", "aliases": ["测试品牌"], "url": "https://example.com" }
+    {
+      "name": "GitHub",
+      "aliases": [
+        "github",
+        "github官网",
+        "github中文"
+      ],
+      "url": "https://github.com"
+    },
+    {
+      "name": "GitHub Desktop",
+      "aliases": [
+        "githubdesktop",
+        "github桌面版"
+      ],
+      "url": "https://desktop.github.com"
+    },
+    {
+      "name": "Steam",
+      "aliases": [
+        "steam",
+        "steam官网",
+        "steam平台",
+        "蒸汽平台"
+      ],
+      "url": "https://store.steampowered.com"
+    },
+    {
+      "name": "Steam 社区",
+      "aliases": [
+        "steam社区",
+        "steam创意工坊"
+      ],
+      "url": "https://steamcommunity.com"
+    },
+    {
+      "name": "Epic Games",
+      "aliases": [
+        "epic",
+        "epicgames",
+        "epic商城",
+        "epic游戏商城"
+      ],
+      "url": "https://www.epicgames.com"
+    },
+    {
+      "name": "育碧",
+      "aliases": [
+        "育碧",
+        "ubisoft",
+        "uplay",
+        "ubisoft connect"
+      ],
+      "url": "https://www.ubisoft.com"
+    },
+    {
+      "name": "EA",
+      "aliases": [
+        "ea",
+        "ea官网",
+        "艺电"
+      ],
+      "url": "https://www.ea.com"
+    },
+    {
+      "name": "暴雪",
+      "aliases": [
+        "暴雪",
+        "blizzard",
+        "战网",
+        "battle.net"
+      ],
+      "url": "https://www.blizzard.com"
+    },
+    {
+      "name": "微软",
+      "aliases": [
+        "微软",
+        "microsoft",
+        "edge",
+        "微软edge",
+        "edge浏览器"
+      ],
+      "url": "https://www.microsoft.com"
+    },
+    {
+      "name": "Microsoft Store",
+      "aliases": [
+        "微软商店",
+        "microsoftstore"
+      ],
+      "url": "https://apps.microsoft.com"
+    },
+    {
+      "name": "Windows",
+      "aliases": [
+        "windows",
+        "windows11",
+        "windows10"
+      ],
+      "url": "https://www.microsoft.com/windows"
+    },
+    {
+      "name": "Office",
+      "aliases": [
+        "office",
+        "microsoftoffice",
+        "microsoft365"
+      ],
+      "url": "https://www.microsoft.com/microsoft-365"
+    },
+    {
+      "name": "Xbox",
+      "aliases": [
+        "xbox",
+        "xbox官网"
+      ],
+      "url": "https://www.xbox.com"
+    },
+    {
+      "name": "PlayStation",
+      "aliases": [
+        "playstation",
+        "ps5",
+        "索尼ps"
+      ],
+      "url": "https://www.playstation.com"
+    },
+    {
+      "name": "任天堂",
+      "aliases": [
+        "任天堂",
+        "nintendo",
+        "switch"
+      ],
+      "url": "https://www.nintendo.com"
+    },
+    {
+      "name": "苹果",
+      "aliases": [
+        "苹果",
+        "apple",
+        "苹果官网",
+        "iphone"
+      ],
+      "url": "https://www.apple.com.cn"
+    },
+    {
+      "name": "华为",
+      "aliases": [
+        "华为",
+        "huawei"
+      ],
+      "url": "https://www.huawei.com"
+    },
+    {
+      "name": "华为商城",
+      "aliases": [
+        "华为商城",
+        "vmall"
+      ],
+      "url": "https://www.vmall.com"
+    },
+    {
+      "name": "华为云",
+      "aliases": [
+        "华为云",
+        "huaweicloud"
+      ],
+      "url": "https://www.huaweicloud.com"
+    },
+    {
+      "name": "荣耀",
+      "aliases": [
+        "荣耀",
+        "honor"
+      ],
+      "url": "https://www.honor.com"
+    },
+    {
+      "name": "小米",
+      "aliases": [
+        "小米",
+        "xiaomi",
+        "小米商城"
+      ],
+      "url": "https://www.mi.com"
+    },
+    {
+      "name": "OPPO",
+      "aliases": [
+        "oppo"
+      ],
+      "url": "https://www.oppo.com"
+    },
+    {
+      "name": "vivo",
+      "aliases": [
+        "vivo"
+      ],
+      "url": "https://www.vivo.com"
+    },
+    {
+      "name": "一加",
+      "aliases": [
+        "一加",
+        "oneplus"
+      ],
+      "url": "https://www.oneplus.com"
+    },
+    {
+      "name": "魅族",
+      "aliases": [
+        "魅族",
+        "meizu"
+      ],
+      "url": "https://www.meizu.com"
+    },
+    {
+      "name": "三星",
+      "aliases": [
+        "三星",
+        "samsung"
+      ],
+      "url": "https://www.samsung.com"
+    },
+    {
+      "name": "联想",
+      "aliases": [
+        "联想",
+        "lenovo"
+      ],
+      "url": "https://www.lenovo.com.cn"
+    },
+    {
+      "name": "戴尔",
+      "aliases": [
+        "戴尔",
+        "dell"
+      ],
+      "url": "https://www.dell.com"
+    },
+    {
+      "name": "华硕",
+      "aliases": [
+        "华硕",
+        "asus"
+      ],
+      "url": "https://www.asus.com"
+    },
+    {
+      "name": "微星",
+      "aliases": [
+        "微星",
+        "msi",
+        "msi afterburner",
+        "afterburner",
+        "微星小飞机"
+      ],
+      "url": "https://www.msi.com"
+    },
+    {
+      "name": "技嘉",
+      "aliases": [
+        "技嘉",
+        "gigabyte"
+      ],
+      "url": "https://www.gigabyte.com"
+    },
+    {
+      "name": "英特尔",
+      "aliases": [
+        "英特尔",
+        "intel"
+      ],
+      "url": "https://www.intel.com"
+    },
+    {
+      "name": "英伟达",
+      "aliases": [
+        "英伟达",
+        "nvidia",
+        "n卡"
+      ],
+      "url": "https://www.nvidia.com"
+    },
+    {
+      "name": "AMD",
+      "aliases": [
+        "amd",
+        "锐龙"
+      ],
+      "url": "https://www.amd.com"
+    },
+    {
+      "name": "腾讯",
+      "aliases": [
+        "腾讯",
+        "tencent"
+      ],
+      "url": "https://www.tencent.com"
+    },
+    {
+      "name": "微信",
+      "aliases": [
+        "微信",
+        "wechat"
+      ],
+      "url": "https://weixin.qq.com"
+    },
+    {
+      "name": "QQ",
+      "aliases": [
+        "qq",
+        "腾讯qq"
+      ],
+      "url": "https://im.qq.com"
+    },
+    {
+      "name": "QQ邮箱",
+      "aliases": [
+        "qq邮箱"
+      ],
+      "url": "https://mail.qq.com"
+    },
+    {
+      "name": "企业微信",
+      "aliases": [
+        "企业微信",
+        "wecom"
+      ],
+      "url": "https://work.weixin.qq.com"
+    },
+    {
+      "name": "微信公众号平台",
+      "aliases": [
+        "微信公众号平台",
+        "公众号平台"
+      ],
+      "url": "https://mp.weixin.qq.com"
+    },
+    {
+      "name": "微信读书",
+      "aliases": [
+        "微信读书"
+      ],
+      "url": "https://weread.qq.com"
+    },
+    {
+      "name": "微信支付",
+      "aliases": [
+        "微信支付"
+      ],
+      "url": "https://pay.weixin.qq.com"
+    },
+    {
+      "name": "腾讯云",
+      "aliases": [
+        "腾讯云"
+      ],
+      "url": "https://cloud.tencent.com"
+    },
+    {
+      "name": "腾讯会议",
+      "aliases": [
+        "腾讯会议"
+      ],
+      "url": "https://meeting.tencent.com"
+    },
+    {
+      "name": "腾讯文档",
+      "aliases": [
+        "腾讯文档"
+      ],
+      "url": "https://docs.qq.com"
+    },
+    {
+      "name": "QQ音乐",
+      "aliases": [
+        "qq音乐"
+      ],
+      "url": "https://y.qq.com"
+    },
+    {
+      "name": "腾讯视频",
+      "aliases": [
+        "腾讯视频"
+      ],
+      "url": "https://v.qq.com"
+    },
+    {
+      "name": "阿里巴巴",
+      "aliases": [
+        "阿里巴巴",
+        "阿里",
+        "alibaba"
+      ],
+      "url": "https://www.alibaba.com"
+    },
+    {
+      "name": "淘宝",
+      "aliases": [
+        "淘宝",
+        "taobao"
+      ],
+      "url": "https://www.taobao.com"
+    },
+    {
+      "name": "天猫",
+      "aliases": [
+        "天猫",
+        "tmall"
+      ],
+      "url": "https://www.tmall.com"
+    },
+    {
+      "name": "1688",
+      "aliases": [
+        "1688",
+        "阿里巴巴批发"
+      ],
+      "url": "https://www.1688.com"
+    },
+    {
+      "name": "支付宝",
+      "aliases": [
+        "支付宝",
+        "alipay"
+      ],
+      "url": "https://www.alipay.com"
+    },
+    {
+      "name": "阿里云",
+      "aliases": [
+        "阿里云",
+        "aliyun"
+      ],
+      "url": "https://www.aliyun.com"
+    },
+    {
+      "name": "钉钉",
+      "aliases": [
+        "钉钉",
+        "dingtalk"
+      ],
+      "url": "https://www.dingtalk.com"
+    },
+    {
+      "name": "飞猪",
+      "aliases": [
+        "飞猪",
+        "fliggy"
+      ],
+      "url": "https://www.fliggy.com"
+    },
+    {
+      "name": "闲鱼",
+      "aliases": [
+        "闲鱼",
+        "goofish"
+      ],
+      "url": "https://www.goofish.com"
+    },
+    {
+      "name": "阿里云盘",
+      "aliases": [
+        "阿里云盘",
+        "alipan"
+      ],
+      "url": "https://www.alipan.com"
+    },
+    {
+      "name": "饿了么",
+      "aliases": [
+        "饿了么",
+        "ele.me"
+      ],
+      "url": "https://www.ele.me"
+    },
+    {
+      "name": "百度",
+      "aliases": [
+        "百度",
+        "baidu"
+      ],
+      "url": "https://www.baidu.com"
+    },
+    {
+      "name": "百度网盘",
+      "aliases": [
+        "百度网盘",
+        "百度云"
+      ],
+      "url": "https://pan.baidu.com"
+    },
+    {
+      "name": "百度地图",
+      "aliases": [
+        "百度地图"
+      ],
+      "url": "https://map.baidu.com"
+    },
+    {
+      "name": "百度翻译",
+      "aliases": [
+        "百度翻译"
+      ],
+      "url": "https://fanyi.baidu.com"
+    },
+    {
+      "name": "文心一言",
+      "aliases": [
+        "文心一言",
+        "文心"
+      ],
+      "url": "https://yiyan.baidu.com"
+    },
+    {
+      "name": "百度贴吧",
+      "aliases": [
+        "百度贴吧",
+        "贴吧"
+      ],
+      "url": "https://tieba.baidu.com"
+    },
+    {
+      "name": "京东",
+      "aliases": [
+        "京东",
+        "jd"
+      ],
+      "url": "https://www.jd.com"
+    },
+    {
+      "name": "拼多多",
+      "aliases": [
+        "拼多多",
+        "pinduoduo"
+      ],
+      "url": "https://www.pinduoduo.com"
+    },
+    {
+      "name": "美团",
+      "aliases": [
+        "美团",
+        "meituan"
+      ],
+      "url": "https://www.meituan.com"
+    },
+    {
+      "name": "大众点评",
+      "aliases": [
+        "大众点评",
+        "dianping"
+      ],
+      "url": "https://www.dianping.com"
+    },
+    {
+      "name": "携程",
+      "aliases": [
+        "携程",
+        "ctrip",
+        "trip.com"
+      ],
+      "url": "https://www.ctrip.com"
+    },
+    {
+      "name": "去哪儿",
+      "aliases": [
+        "去哪儿",
+        "qunar"
+      ],
+      "url": "https://www.qunar.com"
+    },
+    {
+      "name": "同程旅行",
+      "aliases": [
+        "同程",
+        "同程旅行",
+        "ly.com"
+      ],
+      "url": "https://www.ly.com"
+    },
+    {
+      "name": "12306",
+      "aliases": [
+        "12306",
+        "铁路12306",
+        "中国铁路"
+      ],
+      "url": "https://www.12306.cn"
+    },
+    {
+      "name": "顺丰",
+      "aliases": [
+        "顺丰",
+        "顺丰速运",
+        "sfexpress"
+      ],
+      "url": "https://www.sf-express.com"
+    },
+    {
+      "name": "中国邮政",
+      "aliases": [
+        "中国邮政",
+        "邮政"
+      ],
+      "url": "https://www.chinapost.com.cn"
+    },
+    {
+      "name": "苏宁",
+      "aliases": [
+        "苏宁",
+        "苏宁易购",
+        "suning"
+      ],
+      "url": "https://www.suning.com"
+    },
+    {
+      "name": "唯品会",
+      "aliases": [
+        "唯品会",
+        "vip.com"
+      ],
+      "url": "https://www.vip.com"
+    },
+    {
+      "name": "得物",
+      "aliases": [
+        "得物",
+        "dewu"
+      ],
+      "url": "https://www.dewu.com"
+    },
+    {
+      "name": "什么值得买",
+      "aliases": [
+        "什么值得买",
+        "smzdm"
+      ],
+      "url": "https://www.smzdm.com"
+    },
+    {
+      "name": "小红书",
+      "aliases": [
+        "小红书",
+        "xiaohongshu"
+      ],
+      "url": "https://www.xiaohongshu.com"
+    },
+    {
+      "name": "抖音",
+      "aliases": [
+        "抖音",
+        "douyin"
+      ],
+      "url": "https://www.douyin.com"
+    },
+    {
+      "name": "字节跳动",
+      "aliases": [
+        "字节跳动",
+        "bytedance"
+      ],
+      "url": "https://www.bytedance.com"
+    },
+    {
+      "name": "今日头条",
+      "aliases": [
+        "今日头条",
+        "头条"
+      ],
+      "url": "https://www.toutiao.com"
+    },
+    {
+      "name": "火山引擎",
+      "aliases": [
+        "火山引擎",
+        "volcengine"
+      ],
+      "url": "https://www.volcengine.com"
+    },
+    {
+      "name": "飞书",
+      "aliases": [
+        "飞书",
+        "feishu"
+      ],
+      "url": "https://www.feishu.cn"
+    },
+    {
+      "name": "飞书开放平台",
+      "aliases": [
+        "飞书开放平台",
+        "飞书开发者"
+      ],
+      "url": "https://open.feishu.cn"
+    },
+    {
+      "name": "Lark",
+      "aliases": [
+        "lark",
+        "larksuite",
+        "lark国际版"
+      ],
+      "url": "https://www.larksuite.com"
+    },
+    {
+      "name": "快手",
+      "aliases": [
+        "快手",
+        "kuaishou"
+      ],
+      "url": "https://www.kuaishou.com"
+    },
+    {
+      "name": "哔哩哔哩",
+      "aliases": [
+        "哔哩哔哩",
+        "bilibili",
+        "b站",
+        "bilibili官网"
+      ],
+      "url": "https://www.bilibili.com"
+    },
+    {
+      "name": "优酷",
+      "aliases": [
+        "优酷",
+        "youku"
+      ],
+      "url": "https://www.youku.com"
+    },
+    {
+      "name": "爱奇艺",
+      "aliases": [
+        "爱奇艺",
+        "iqiyi"
+      ],
+      "url": "https://www.iqiyi.com"
+    },
+    {
+      "name": "芒果TV",
+      "aliases": [
+        "芒果tv",
+        "mgtv"
+      ],
+      "url": "https://www.mgtv.com"
+    },
+    {
+      "name": "网易",
+      "aliases": [
+        "网易",
+        "netease"
+      ],
+      "url": "https://www.163.com"
+    },
+    {
+      "name": "网易云音乐",
+      "aliases": [
+        "网易云音乐",
+        "网易云"
+      ],
+      "url": "https://music.163.com"
+    },
+    {
+      "name": "网易严选",
+      "aliases": [
+        "网易严选"
+      ],
+      "url": "https://you.163.com"
+    },
+    {
+      "name": "有道",
+      "aliases": [
+        "有道",
+        "有道词典",
+        "youdao"
+      ],
+      "url": "https://www.youdao.com"
+    },
+    {
+      "name": "有道云笔记",
+      "aliases": [
+        "有道云笔记"
+      ],
+      "url": "https://note.youdao.com"
+    },
+    {
+      "name": "新浪",
+      "aliases": [
+        "新浪",
+        "sina"
+      ],
+      "url": "https://www.sina.com.cn"
+    },
+    {
+      "name": "微博",
+      "aliases": [
+        "微博",
+        "weibo"
+      ],
+      "url": "https://weibo.com"
+    },
+    {
+      "name": "知乎",
+      "aliases": [
+        "知乎",
+        "zhihu"
+      ],
+      "url": "https://www.zhihu.com"
+    },
+    {
+      "name": "豆瓣",
+      "aliases": [
+        "豆瓣",
+        "douban"
+      ],
+      "url": "https://www.douban.com"
+    },
+    {
+      "name": "搜狐",
+      "aliases": [
+        "搜狐",
+        "sohu"
+      ],
+      "url": "https://www.sohu.com"
+    },
+    {
+      "name": "搜狗",
+      "aliases": [
+        "搜狗",
+        "sogou"
+      ],
+      "url": "https://www.sogou.com"
+    },
+    {
+      "name": "360",
+      "aliases": [
+        "360",
+        "奇虎360",
+        "360安全卫士"
+      ],
+      "url": "https://www.360.cn"
+    },
+    {
+      "name": "迅雷",
+      "aliases": [
+        "迅雷",
+        "xunlei"
+      ],
+      "url": "https://www.xunlei.com"
+    },
+    {
+      "name": "夸克",
+      "aliases": [
+        "夸克",
+        "夸克浏览器",
+        "quark"
+      ],
+      "url": "https://www.quark.cn"
+    },
+    {
+      "name": "WPS",
+      "aliases": [
+        "wps",
+        "金山办公"
+      ],
+      "url": "https://www.wps.cn"
+    },
+    {
+      "name": "金山",
+      "aliases": [
+        "金山",
+        "kingsoft"
+      ],
+      "url": "https://www.kingsoft.com"
+    },
+    {
+      "name": "石墨文档",
+      "aliases": [
+        "石墨文档",
+        "石墨",
+        "shimo"
+      ],
+      "url": "https://shimo.im"
+    },
+    {
+      "name": "语雀",
+      "aliases": [
+        "语雀",
+        "yuque"
+      ],
+      "url": "https://www.yuque.com"
+    },
+    {
+      "name": "Notion",
+      "aliases": [
+        "notion",
+        "notion官网"
+      ],
+      "url": "https://www.notion.so"
+    },
+    {
+      "name": "Figma",
+      "aliases": [
+        "figma"
+      ],
+      "url": "https://www.figma.com"
+    },
+    {
+      "name": "Canva",
+      "aliases": [
+        "canva",
+        "可画"
+      ],
+      "url": "https://www.canva.com"
+    },
+    {
+      "name": "Adobe",
+      "aliases": [
+        "adobe",
+        "ps",
+        "pr",
+        "ae",
+        "photoshop",
+        "ps修图",
+        "illustrator",
+        "ai矢量"
+      ],
+      "url": "https://www.adobe.com"
+    },
+    {
+      "name": "Autodesk",
+      "aliases": [
+        "autodesk",
+        "cad",
+        "3dsmax",
+        "maya",
+        "autocad"
+      ],
+      "url": "https://www.autodesk.com"
+    },
+    {
+      "name": "Blender",
+      "aliases": [
+        "blender"
+      ],
+      "url": "https://www.blender.org"
+    },
+    {
+      "name": "Unity",
+      "aliases": [
+        "unity",
+        "unity3d"
+      ],
+      "url": "https://unity.com"
+    },
+    {
+      "name": "虚幻引擎",
+      "aliases": [
+        "虚幻引擎",
+        "unrealengine",
+        "ue5",
+        "虚幻5"
+      ],
+      "url": "https://www.unrealengine.com"
+    },
+    {
+      "name": "JetBrains",
+      "aliases": [
+        "jetbrains",
+        "webstorm"
+      ],
+      "url": "https://www.jetbrains.com"
+    },
+    {
+      "name": "IntelliJ IDEA",
+      "aliases": [
+        "intellijidea",
+        "idea",
+        "intellij"
+      ],
+      "url": "https://www.jetbrains.com/idea/"
+    },
+    {
+      "name": "PyCharm",
+      "aliases": [
+        "pycharm"
+      ],
+      "url": "https://www.jetbrains.com/pycharm/"
+    },
+    {
+      "name": "VS Code",
+      "aliases": [
+        "vscode",
+        "visualstudiocode",
+        "vs代码"
+      ],
+      "url": "https://code.visualstudio.com"
+    },
+    {
+      "name": "Visual Studio",
+      "aliases": [
+        "visualstudio",
+        "vs2022",
+        "vs2019"
+      ],
+      "url": "https://visualstudio.microsoft.com"
+    },
+    {
+      "name": "Git",
+      "aliases": [
+        "git",
+        "git官网"
+      ],
+      "url": "https://git-scm.com"
+    },
+    {
+      "name": "Python",
+      "aliases": [
+        "python",
+        "python官网"
+      ],
+      "url": "https://www.python.org"
+    },
+    {
+      "name": "Node.js",
+      "aliases": [
+        "nodejs",
+        "node.js",
+        "node"
+      ],
+      "url": "https://nodejs.org"
+    },
+    {
+      "name": "Java",
+      "aliases": [
+        "java",
+        "jdk",
+        "java官网"
+      ],
+      "url": "https://www.java.com"
+    },
+    {
+      "name": "Docker",
+      "aliases": [
+        "docker"
+      ],
+      "url": "https://www.docker.com"
+    },
+    {
+      "name": "VMware",
+      "aliases": [
+        "vmware"
+      ],
+      "url": "https://www.vmware.com"
+    },
+    {
+      "name": "Ubuntu",
+      "aliases": [
+        "ubuntu"
+      ],
+      "url": "https://ubuntu.com"
+    },
+    {
+      "name": "CentOS",
+      "aliases": [
+        "centos"
+      ],
+      "url": "https://www.centos.org"
+    },
+    {
+      "name": "MDN",
+      "aliases": [
+        "mdn",
+        "mozilla开发者"
+      ],
+      "url": "https://developer.mozilla.org"
+    },
+    {
+      "name": "Stack Overflow",
+      "aliases": [
+        "stackoverflow",
+        "stackoverflow官网"
+      ],
+      "url": "https://stackoverflow.com"
+    },
+    {
+      "name": "npm",
+      "aliases": [
+        "npm",
+        "npmjs"
+      ],
+      "url": "https://www.npmjs.com"
+    },
+    {
+      "name": "Gitee",
+      "aliases": [
+        "gitee",
+        "码云"
+      ],
+      "url": "https://gitee.com"
+    },
+    {
+      "name": "CSDN",
+      "aliases": [
+        "csdn"
+      ],
+      "url": "https://www.csdn.net"
+    },
+    {
+      "name": "博客园",
+      "aliases": [
+        "博客园",
+        "cnblogs"
+      ],
+      "url": "https://www.cnblogs.com"
+    },
+    {
+      "name": "掘金",
+      "aliases": [
+        "掘金",
+        "juejin"
+      ],
+      "url": "https://juejin.cn"
+    },
+    {
+      "name": "开源中国",
+      "aliases": [
+        "开源中国",
+        "oschina"
+      ],
+      "url": "https://www.oschina.net"
+    },
+    {
+      "name": "菜鸟教程",
+      "aliases": [
+        "菜鸟教程",
+        "runoob"
+      ],
+      "url": "https://www.runoob.com"
+    },
+    {
+      "name": "中国大学MOOC",
+      "aliases": [
+        "中国大学mooc",
+        "icourse163"
+      ],
+      "url": "https://www.icourse163.org"
+    },
+    {
+      "name": "学堂在线",
+      "aliases": [
+        "学堂在线",
+        "xuetangx"
+      ],
+      "url": "https://www.xuetangx.com"
+    },
+    {
+      "name": "知网",
+      "aliases": [
+        "知网",
+        "cnki",
+        "中国知网"
+      ],
+      "url": "https://www.cnki.net"
+    },
+    {
+      "name": "学信网",
+      "aliases": [
+        "学信网",
+        "chsi"
+      ],
+      "url": "https://www.chsi.com.cn"
+    },
+    {
+      "name": "中国政府网",
+      "aliases": [
+        "中国政府网",
+        "国务院"
+      ],
+      "url": "https://www.gov.cn"
+    },
+    {
+      "name": "国家税务总局",
+      "aliases": [
+        "国家税务总局",
+        "税务总局"
+      ],
+      "url": "https://www.chinatax.gov.cn"
+    },
+    {
+      "name": "中国移动",
+      "aliases": [
+        "中国移动",
+        "移动营业厅"
+      ],
+      "url": "https://www.10086.cn"
+    },
+    {
+      "name": "中国联通",
+      "aliases": [
+        "中国联通",
+        "联通"
+      ],
+      "url": "https://www.10010.com"
+    },
+    {
+      "name": "中国电信",
+      "aliases": [
+        "中国电信",
+        "电信营业厅"
+      ],
+      "url": "https://www.189.cn"
+    },
+    {
+      "name": "工商银行",
+      "aliases": [
+        "工商银行",
+        "icbc",
+        "工行"
+      ],
+      "url": "https://www.icbc.com.cn"
+    },
+    {
+      "name": "建设银行",
+      "aliases": [
+        "建设银行",
+        "ccb",
+        "建行"
+      ],
+      "url": "https://www.ccb.com"
+    },
+    {
+      "name": "农业银行",
+      "aliases": [
+        "农业银行",
+        "abchina",
+        "农行"
+      ],
+      "url": "https://www.abchina.com"
+    },
+    {
+      "name": "中国银行",
+      "aliases": [
+        "中国银行",
+        "boc",
+        "中行"
+      ],
+      "url": "https://www.boc.cn"
+    },
+    {
+      "name": "招商银行",
+      "aliases": [
+        "招商银行",
+        "cmbchina",
+        "招行"
+      ],
+      "url": "https://www.cmbchina.com"
+    },
+    {
+      "name": "国家电网",
+      "aliases": [
+        "国家电网",
+        "sgcc"
+      ],
+      "url": "https://www.sgcc.com.cn"
+    },
+    {
+      "name": "高德地图",
+      "aliases": [
+        "高德",
+        "高德地图",
+        "amap"
+      ],
+      "url": "https://www.amap.com"
+    },
+    {
+      "name": "贝壳找房",
+      "aliases": [
+        "贝壳",
+        "贝壳找房",
+        "ke.com"
+      ],
+      "url": "https://www.ke.com"
+    },
+    {
+      "name": "链家",
+      "aliases": [
+        "链家",
+        "lianjia"
+      ],
+      "url": "https://www.lianjia.com"
+    },
+    {
+      "name": "58同城",
+      "aliases": [
+        "58同城",
+        "58.com"
+      ],
+      "url": "https://www.58.com"
+    },
+    {
+      "name": "BOSS直聘",
+      "aliases": [
+        "boss直聘",
+        "zhipin"
+      ],
+      "url": "https://www.zhipin.com"
+    },
+    {
+      "name": "智联招聘",
+      "aliases": [
+        "智联招聘",
+        "智联",
+        "zhaopin"
+      ],
+      "url": "https://www.zhaopin.com"
+    },
+    {
+      "name": "前程无忧",
+      "aliases": [
+        "前程无忧",
+        "51job"
+      ],
+      "url": "https://www.51job.com"
+    },
+    {
+      "name": "猎聘",
+      "aliases": [
+        "猎聘",
+        "liepin"
+      ],
+      "url": "https://www.liepin.com"
+    },
+    {
+      "name": "汽车之家",
+      "aliases": [
+        "汽车之家",
+        "autohome"
+      ],
+      "url": "https://www.autohome.com.cn"
+    },
+    {
+      "name": "懂车帝",
+      "aliases": [
+        "懂车帝",
+        "dongchedi"
+      ],
+      "url": "https://www.dongchedi.com"
+    },
+    {
+      "name": "猫眼电影",
+      "aliases": [
+        "猫眼",
+        "猫眼电影",
+        "maoyan"
+      ],
+      "url": "https://www.maoyan.com"
+    },
+    {
+      "name": "淘票票",
+      "aliases": [
+        "淘票票",
+        "taopiaopiao"
+      ],
+      "url": "https://www.taopiaopiao.com"
+    },
+    {
+      "name": "喜马拉雅",
+      "aliases": [
+        "喜马拉雅",
+        "ximalaya"
+      ],
+      "url": "https://www.ximalaya.com"
+    },
+    {
+      "name": "起点中文网",
+      "aliases": [
+        "起点",
+        "起点中文网",
+        "qidian"
+      ],
+      "url": "https://www.qidian.com"
+    },
+    {
+      "name": "晋江文学城",
+      "aliases": [
+        "晋江",
+        "晋江文学城",
+        "jjwxc"
+      ],
+      "url": "https://www.jjwxc.net"
+    },
+    {
+      "name": "番茄小说",
+      "aliases": [
+        "番茄小说",
+        "fanqienovel"
+      ],
+      "url": "https://fanqienovel.com"
+    },
+    {
+      "name": "酷狗音乐",
+      "aliases": [
+        "酷狗",
+        "酷狗音乐",
+        "kugou"
+      ],
+      "url": "https://www.kugou.com"
+    },
+    {
+      "name": "酷我音乐",
+      "aliases": [
+        "酷我",
+        "酷我音乐",
+        "kuwo"
+      ],
+      "url": "https://www.kuwo.cn"
+    },
+    {
+      "name": "虎牙",
+      "aliases": [
+        "虎牙",
+        "虎牙直播",
+        "huya"
+      ],
+      "url": "https://www.huya.com"
+    },
+    {
+      "name": "斗鱼",
+      "aliases": [
+        "斗鱼",
+        "斗鱼直播",
+        "douyu"
+      ],
+      "url": "https://www.douyu.com"
+    },
+    {
+      "name": "虎扑",
+      "aliases": [
+        "虎扑",
+        "hupu"
+      ],
+      "url": "https://www.hupu.com"
+    },
+    {
+      "name": "英雄联盟",
+      "aliases": [
+        "英雄联盟",
+        "lol",
+        "lol官网"
+      ],
+      "url": "https://lol.qq.com"
+    },
+    {
+      "name": "原神",
+      "aliases": [
+        "原神",
+        "genshin"
+      ],
+      "url": "https://ys.mihoyo.com"
+    },
+    {
+      "name": "米哈游",
+      "aliases": [
+        "米哈游",
+        "mihoyo"
+      ],
+      "url": "https://www.mihoyo.com"
+    },
+    {
+      "name": "无畏契约",
+      "aliases": [
+        "无畏契约",
+        "valorant"
+      ],
+      "url": "https://val.qq.com"
+    },
+    {
+      "name": "反恐精英",
+      "aliases": [
+        "cs2",
+        "csgo",
+        "反恐精英"
+      ],
+      "url": "https://www.counter-strike.net"
+    },
+    {
+      "name": "使命召唤",
+      "aliases": [
+        "使命召唤",
+        "callofduty",
+        "cod"
+      ],
+      "url": "https://www.callofduty.com"
+    },
+    {
+      "name": "我的世界",
+      "aliases": [
+        "我的世界",
+        "minecraft"
+      ],
+      "url": "https://www.minecraft.net"
+    },
+    {
+      "name": "王者荣耀",
+      "aliases": [
+        "王者荣耀",
+        "王者"
+      ],
+      "url": "https://pvp.qq.com"
+    },
+    {
+      "name": "和平精英",
+      "aliases": [
+        "和平精英"
+      ],
+      "url": "https://gp.qq.com"
+    },
+    {
+      "name": "Google",
+      "aliases": [
+        "谷歌",
+        "google",
+        "chrome",
+        "谷歌浏览器",
+        "google chrome"
+      ],
+      "url": "https://www.google.com"
+    },
+    {
+      "name": "谷歌翻译",
+      "aliases": [
+        "谷歌翻译",
+        "googletranslate"
+      ],
+      "url": "https://translate.google.com"
+    },
+    {
+      "name": "YouTube",
+      "aliases": [
+        "youtube",
+        "油管"
+      ],
+      "url": "https://www.youtube.com"
+    },
+    {
+      "name": "Gmail",
+      "aliases": [
+        "gmail",
+        "谷歌邮箱"
+      ],
+      "url": "https://mail.google.com"
+    },
+    {
+      "name": "OpenAI",
+      "aliases": [
+        "openai"
+      ],
+      "url": "https://openai.com"
+    },
+    {
+      "name": "ChatGPT",
+      "aliases": [
+        "chatgpt",
+        "gpt",
+        "chatgpt官网"
+      ],
+      "url": "https://chat.openai.com"
+    },
+    {
+      "name": "Claude",
+      "aliases": [
+        "claude",
+        "anthropic"
+      ],
+      "url": "https://claude.ai"
+    },
+    {
+      "name": "Gemini",
+      "aliases": [
+        "gemini",
+        "谷歌gemini"
+      ],
+      "url": "https://gemini.google.com"
+    },
+    {
+      "name": "豆包",
+      "aliases": [
+        "豆包",
+        "doubao"
+      ],
+      "url": "https://www.doubao.com"
+    },
+    {
+      "name": "Kimi",
+      "aliases": [
+        "kimi",
+        "月之暗面"
+      ],
+      "url": "https://kimi.moonshot.cn"
+    },
+    {
+      "name": "DeepSeek",
+      "aliases": [
+        "deepseek",
+        "深度求索"
+      ],
+      "url": "https://www.deepseek.com"
+    },
+    {
+      "name": "通义千问",
+      "aliases": [
+        "通义千问",
+        "通义",
+        "qwen"
+      ],
+      "url": "https://tongyi.aliyun.com"
+    },
+    {
+      "name": "讯飞星火",
+      "aliases": [
+        "讯飞星火",
+        "星火大模型",
+        "xfyun"
+      ],
+      "url": "https://xinghuo.xfyun.cn"
+    },
+    {
+      "name": "智谱清言",
+      "aliases": [
+        "智谱清言",
+        "智谱",
+        "chatglm"
+      ],
+      "url": "https://chatglm.cn"
+    },
+    {
+      "name": "Zoom",
+      "aliases": [
+        "zoom"
+      ],
+      "url": "https://zoom.us"
+    },
+    {
+      "name": "Slack",
+      "aliases": [
+        "slack"
+      ],
+      "url": "https://slack.com"
+    },
+    {
+      "name": "Teams",
+      "aliases": [
+        "teams",
+        "微软teams"
+      ],
+      "url": "https://teams.microsoft.com"
+    },
+    {
+      "name": "Trello",
+      "aliases": [
+        "trello"
+      ],
+      "url": "https://trello.com"
+    },
+    {
+      "name": "Asana",
+      "aliases": [
+        "asana"
+      ],
+      "url": "https://asana.com"
+    },
+    {
+      "name": "印象笔记",
+      "aliases": [
+        "印象笔记",
+        "evernote"
+      ],
+      "url": "https://www.yinxiang.com"
+    },
+    {
+      "name": "Dropbox",
+      "aliases": [
+        "dropbox"
+      ],
+      "url": "https://www.dropbox.com"
+    },
+    {
+      "name": "Google Drive",
+      "aliases": [
+        "google drive",
+        "谷歌云盘"
+      ],
+      "url": "https://drive.google.com"
+    },
+    {
+      "name": "OneDrive",
+      "aliases": [
+        "onedrive"
+      ],
+      "url": "https://onedrive.live.com"
+    },
+    {
+      "name": "亚马逊",
+      "aliases": [
+        "亚马逊",
+        "amazon"
+      ],
+      "url": "https://www.amazon.com"
+    },
+    {
+      "name": "eBay",
+      "aliases": [
+        "ebay"
+      ],
+      "url": "https://www.ebay.com"
+    },
+    {
+      "name": "SHEIN",
+      "aliases": [
+        "shein",
+        "希音"
+      ],
+      "url": "https://www.shein.com"
+    },
+    {
+      "name": "Temu",
+      "aliases": [
+        "temu"
+      ],
+      "url": "https://www.temu.com"
+    },
+    {
+      "name": "沃尔玛",
+      "aliases": [
+        "沃尔玛",
+        "walmart"
+      ],
+      "url": "https://www.walmart.com"
+    },
+    {
+      "name": "盒马",
+      "aliases": [
+        "盒马",
+        "盒马鲜生",
+        "freshippo"
+      ],
+      "url": "https://www.freshippo.com"
+    },
+    {
+      "name": "名创优品",
+      "aliases": [
+        "名创优品",
+        "miniso"
+      ],
+      "url": "https://www.miniso.com"
+    },
+    {
+      "name": "无印良品",
+      "aliases": [
+        "无印良品",
+        "muji"
+      ],
+      "url": "https://www.muji.com"
+    },
+    {
+      "name": "宜家",
+      "aliases": [
+        "宜家",
+        "ikea"
+      ],
+      "url": "https://www.ikea.cn"
+    },
+    {
+      "name": "耐克",
+      "aliases": [
+        "耐克",
+        "nike"
+      ],
+      "url": "https://www.nike.com"
+    },
+    {
+      "name": "阿迪达斯",
+      "aliases": [
+        "阿迪达斯",
+        "adidas"
+      ],
+      "url": "https://www.adidas.com"
+    },
+    {
+      "name": "李宁",
+      "aliases": [
+        "李宁",
+        "lining"
+      ],
+      "url": "https://www.lining.com"
+    },
+    {
+      "name": "波司登",
+      "aliases": [
+        "波司登",
+        "bosideng"
+      ],
+      "url": "https://www.bosideng.com"
+    },
+    {
+      "name": "途牛",
+      "aliases": [
+        "途牛",
+        "tuniu"
+      ],
+      "url": "https://www.tuniu.com"
+    },
+    {
+      "name": "马蜂窝",
+      "aliases": [
+        "马蜂窝",
+        "mafengwo"
+      ],
+      "url": "https://www.mafengwo.cn"
+    },
+    {
+      "name": "穷游",
+      "aliases": [
+        "穷游",
+        "qyer"
+      ],
+      "url": "https://www.qyer.com"
+    },
+    {
+      "name": "Airbnb",
+      "aliases": [
+        "airbnb",
+        "爱彼迎"
+      ],
+      "url": "https://www.airbnb.com"
+    },
+    {
+      "name": "Booking",
+      "aliases": [
+        "booking",
+        "booking.com"
+      ],
+      "url": "https://www.booking.com"
+    },
+    {
+      "name": "Agoda",
+      "aliases": [
+        "agoda"
+      ],
+      "url": "https://www.agoda.com"
+    },
+    {
+      "name": "中国国航",
+      "aliases": [
+        "中国国航",
+        "国航",
+        "airchina"
+      ],
+      "url": "https://www.airchina.com.cn"
+    },
+    {
+      "name": "南方航空",
+      "aliases": [
+        "南方航空",
+        "南航",
+        "csair"
+      ],
+      "url": "https://www.csair.com"
+    },
+    {
+      "name": "东方航空",
+      "aliases": [
+        "东方航空",
+        "东航",
+        "ceair"
+      ],
+      "url": "https://www.ceair.com"
+    },
+    {
+      "name": "春秋航空",
+      "aliases": [
+        "春秋航空",
+        "spring airlines"
+      ],
+      "url": "https://www.ch.com"
+    },
+    {
+      "name": "神州租车",
+      "aliases": [
+        "神州租车",
+        "zuche"
+      ],
+      "url": "https://www.zuche.com"
+    },
+    {
+      "name": "中通快递",
+      "aliases": [
+        "中通",
+        "中通快递",
+        "zto"
+      ],
+      "url": "https://www.zto.com"
+    },
+    {
+      "name": "圆通速递",
+      "aliases": [
+        "圆通",
+        "圆通速递",
+        "yto"
+      ],
+      "url": "https://www.yto.net.cn"
+    },
+    {
+      "name": "韵达快递",
+      "aliases": [
+        "韵达",
+        "韵达快递",
+        "yunda"
+      ],
+      "url": "https://www.yundaex.com"
+    },
+    {
+      "name": "极兔速递",
+      "aliases": [
+        "极兔",
+        "极兔速递",
+        "jtexpress"
+      ],
+      "url": "https://www.jtexpress.com"
+    },
+    {
+      "name": "德邦快递",
+      "aliases": [
+        "德邦",
+        "德邦快递",
+        "deppon"
+      ],
+      "url": "https://www.deppon.com"
+    },
+    {
+      "name": "菜鸟",
+      "aliases": [
+        "菜鸟",
+        "菜鸟网络",
+        "cainiao"
+      ],
+      "url": "https://www.cainiao.com"
+    },
+    {
+      "name": "国家医保局",
+      "aliases": [
+        "国家医保局",
+        "医保局"
+      ],
+      "url": "https://www.nhsa.gov.cn"
+    },
+    {
+      "name": "人力资源和社会保障部",
+      "aliases": [
+        "人社部",
+        "人力资源和社会保障部"
+      ],
+      "url": "https://www.mohrss.gov.cn"
+    },
+    {
+      "name": "教育部",
+      "aliases": [
+        "教育部"
+      ],
+      "url": "https://www.moe.gov.cn"
+    },
+    {
+      "name": "公安部",
+      "aliases": [
+        "公安部"
+      ],
+      "url": "https://www.mps.gov.cn"
+    },
+    {
+      "name": "外交部",
+      "aliases": [
+        "外交部"
+      ],
+      "url": "https://www.fmprc.gov.cn"
+    },
+    {
+      "name": "财政部",
+      "aliases": [
+        "财政部"
+      ],
+      "url": "https://www.mof.gov.cn"
+    },
+    {
+      "name": "交通运输部",
+      "aliases": [
+        "交通运输部"
+      ],
+      "url": "https://www.mot.gov.cn"
+    },
+    {
+      "name": "国家卫健委",
+      "aliases": [
+        "卫健委",
+        "国家卫健委"
+      ],
+      "url": "https://www.nhc.gov.cn"
+    },
+    {
+      "name": "海关总署",
+      "aliases": [
+        "海关总署",
+        "海关"
+      ],
+      "url": "https://www.customs.gov.cn"
+    },
+    {
+      "name": "国家统计局",
+      "aliases": [
+        "国家统计局",
+        "统计局"
+      ],
+      "url": "https://www.stats.gov.cn"
+    },
+    {
+      "name": "湖北省人民政府",
+      "aliases": [
+        "湖北省人民政府",
+        "湖北省政府",
+        "湖北政务"
+      ],
+      "url": "https://www.hubei.gov.cn"
+    },
+    {
+      "name": "荆门市人民政府",
+      "aliases": [
+        "荆门市人民政府",
+        "荆门市政府"
+      ],
+      "url": "https://www.jingmen.gov.cn"
+    },
+    {
+      "name": "中国裁判文书网",
+      "aliases": [
+        "裁判文书网",
+        "中国裁判文书网"
+      ],
+      "url": "https://wenshu.court.gov.cn"
+    },
+    {
+      "name": "信用中国",
+      "aliases": [
+        "信用中国"
+      ],
+      "url": "https://www.creditchina.gov.cn"
+    },
+    {
+      "name": "国家企业信用信息公示系统",
+      "aliases": [
+        "企业信用信息公示系统",
+        "gsxt"
+      ],
+      "url": "https://www.gsxt.gov.cn"
+    },
+    {
+      "name": "全国12315平台",
+      "aliases": [
+        "12315",
+        "全国12315平台"
+      ],
+      "url": "https://www.12315.cn"
+    },
+    {
+      "name": "中国天气网",
+      "aliases": [
+        "中国天气网",
+        "天气预报"
+      ],
+      "url": "https://www.weather.com.cn"
+    },
+    {
+      "name": "研招网",
+      "aliases": [
+        "研招网",
+        "中国研究生招生信息网"
+      ],
+      "url": "https://yz.chsi.com.cn"
+    },
+    {
+      "name": "人教社",
+      "aliases": [
+        "人教社",
+        "人民教育出版社"
+      ],
+      "url": "https://www.pep.com.cn"
+    },
+    {
+      "name": "网易公开课",
+      "aliases": [
+        "网易公开课"
+      ],
+      "url": "https://open.163.com"
+    },
+    {
+      "name": "慕课网",
+      "aliases": [
+        "慕课网",
+        "imooc"
+      ],
+      "url": "https://www.imooc.com"
+    },
+    {
+      "name": "极客时间",
+      "aliases": [
+        "极客时间",
+        "geekbang"
+      ],
+      "url": "https://time.geekbang.org"
+    },
+    {
+      "name": "力扣",
+      "aliases": [
+        "力扣",
+        "leetcode"
+      ],
+      "url": "https://leetcode.cn"
+    },
+    {
+      "name": "牛客网",
+      "aliases": [
+        "牛客",
+        "牛客网",
+        "nowcoder"
+      ],
+      "url": "https://www.nowcoder.com"
+    },
+    {
+      "name": "洛谷",
+      "aliases": [
+        "洛谷",
+        "luogu"
+      ],
+      "url": "https://www.luogu.com.cn"
+    },
+    {
+      "name": "Codeforces",
+      "aliases": [
+        "codeforces"
+      ],
+      "url": "https://codeforces.com"
+    },
+    {
+      "name": "Coursera",
+      "aliases": [
+        "coursera"
+      ],
+      "url": "https://www.coursera.org"
+    },
+    {
+      "name": "edX",
+      "aliases": [
+        "edx"
+      ],
+      "url": "https://www.edx.org"
+    },
+    {
+      "name": "Khan Academy",
+      "aliases": [
+        "khan academy",
+        "可汗学院"
+      ],
+      "url": "https://www.khanacademy.org"
+    },
+    {
+      "name": "多邻国",
+      "aliases": [
+        "多邻国",
+        "duolingo"
+      ],
+      "url": "https://www.duolingo.com"
+    },
+    {
+      "name": "百词斩",
+      "aliases": [
+        "百词斩",
+        "baicizhan"
+      ],
+      "url": "https://www.baicizhan.com"
+    },
+    {
+      "name": "GitLab",
+      "aliases": [
+        "gitlab"
+      ],
+      "url": "https://gitlab.com"
+    },
+    {
+      "name": "Bitbucket",
+      "aliases": [
+        "bitbucket"
+      ],
+      "url": "https://bitbucket.org"
+    },
+    {
+      "name": "Homebrew",
+      "aliases": [
+        "homebrew",
+        "brew"
+      ],
+      "url": "https://brew.sh"
+    },
+    {
+      "name": "Rust",
+      "aliases": [
+        "rust",
+        "rustlang"
+      ],
+      "url": "https://www.rust-lang.org"
+    },
+    {
+      "name": "Go",
+      "aliases": [
+        "golang",
+        "go语言"
+      ],
+      "url": "https://go.dev"
+    },
+    {
+      "name": "PHP",
+      "aliases": [
+        "php"
+      ],
+      "url": "https://www.php.net"
+    },
+    {
+      "name": "Ruby",
+      "aliases": [
+        "ruby"
+      ],
+      "url": "https://www.ruby-lang.org"
+    },
+    {
+      "name": "MySQL",
+      "aliases": [
+        "mysql"
+      ],
+      "url": "https://www.mysql.com"
+    },
+    {
+      "name": "PostgreSQL",
+      "aliases": [
+        "postgresql",
+        "pgsql"
+      ],
+      "url": "https://www.postgresql.org"
+    },
+    {
+      "name": "Redis",
+      "aliases": [
+        "redis"
+      ],
+      "url": "https://redis.io"
+    },
+    {
+      "name": "MongoDB",
+      "aliases": [
+        "mongodb"
+      ],
+      "url": "https://www.mongodb.com"
+    },
+    {
+      "name": "Nginx",
+      "aliases": [
+        "nginx"
+      ],
+      "url": "https://nginx.org"
+    },
+    {
+      "name": "Apache",
+      "aliases": [
+        "apache",
+        "httpd"
+      ],
+      "url": "https://httpd.apache.org"
+    },
+    {
+      "name": "Kubernetes",
+      "aliases": [
+        "kubernetes",
+        "k8s"
+      ],
+      "url": "https://kubernetes.io"
+    },
+    {
+      "name": "Grafana",
+      "aliases": [
+        "grafana"
+      ],
+      "url": "https://grafana.com"
+    },
+    {
+      "name": "Prometheus",
+      "aliases": [
+        "prometheus"
+      ],
+      "url": "https://prometheus.io"
+    },
+    {
+      "name": "Jenkins",
+      "aliases": [
+        "jenkins"
+      ],
+      "url": "https://www.jenkins.io"
+    },
+    {
+      "name": "Postman",
+      "aliases": [
+        "postman"
+      ],
+      "url": "https://www.postman.com"
+    },
+    {
+      "name": "Cloudflare",
+      "aliases": [
+        "cloudflare"
+      ],
+      "url": "https://www.cloudflare.com"
+    },
+    {
+      "name": "DigitalOcean",
+      "aliases": [
+        "digitalocean"
+      ],
+      "url": "https://www.digitalocean.com"
+    },
+    {
+      "name": "Vercel",
+      "aliases": [
+        "vercel"
+      ],
+      "url": "https://vercel.com"
+    },
+    {
+      "name": "Netlify",
+      "aliases": [
+        "netlify"
+      ],
+      "url": "https://www.netlify.com"
+    },
+    {
+      "name": "PyPI",
+      "aliases": [
+        "pypi"
+      ],
+      "url": "https://pypi.org"
+    },
+    {
+      "name": "Anaconda",
+      "aliases": [
+        "anaconda"
+      ],
+      "url": "https://www.anaconda.com"
+    },
+    {
+      "name": "Jupyter",
+      "aliases": [
+        "jupyter",
+        "jupyter notebook"
+      ],
+      "url": "https://jupyter.org"
+    },
+    {
+      "name": "TensorFlow",
+      "aliases": [
+        "tensorflow"
+      ],
+      "url": "https://www.tensorflow.org"
+    },
+    {
+      "name": "PyTorch",
+      "aliases": [
+        "pytorch"
+      ],
+      "url": "https://pytorch.org"
+    },
+    {
+      "name": "Hugging Face",
+      "aliases": [
+        "huggingface",
+        "hugging face"
+      ],
+      "url": "https://huggingface.co"
+    },
+    {
+      "name": "Kaggle",
+      "aliases": [
+        "kaggle"
+      ],
+      "url": "https://www.kaggle.com"
+    },
+    {
+      "name": "Ollama",
+      "aliases": [
+        "ollama"
+      ],
+      "url": "https://ollama.com"
+    },
+    {
+      "name": "Cursor",
+      "aliases": [
+        "cursor"
+      ],
+      "url": "https://cursor.com"
+    },
+    {
+      "name": "Sublime Text",
+      "aliases": [
+        "sublime",
+        "sublime text"
+      ],
+      "url": "https://www.sublimetext.com"
+    },
+    {
+      "name": "Notepad++",
+      "aliases": [
+        "notepad++",
+        "notepad"
+      ],
+      "url": "https://notepad-plus-plus.org"
+    },
+    {
+      "name": "7-Zip",
+      "aliases": [
+        "7zip",
+        "7-zip"
+      ],
+      "url": "https://www.7-zip.org"
+    },
+    {
+      "name": "WinRAR",
+      "aliases": [
+        "winrar"
+      ],
+      "url": "https://www.rarlab.com"
+    },
+    {
+      "name": "Everything 搜索",
+      "aliases": [
+        "everything搜索",
+        "voidtools",
+        "everything",
+        "everything搜索工具"
+      ],
+      "url": "https://www.voidtools.com"
+    },
+    {
+      "name": "OBS Studio",
+      "aliases": [
+        "obs",
+        "obs studio"
+      ],
+      "url": "https://obsproject.com"
+    },
+    {
+      "name": "VLC",
+      "aliases": [
+        "vlc"
+      ],
+      "url": "https://www.videolan.org"
+    },
+    {
+      "name": "Firefox",
+      "aliases": [
+        "firefox",
+        "火狐"
+      ],
+      "url": "https://www.mozilla.org"
+    },
+    {
+      "name": "Brave",
+      "aliases": [
+        "brave"
+      ],
+      "url": "https://brave.com"
+    },
+    {
+      "name": "Opera",
+      "aliases": [
+        "opera"
+      ],
+      "url": "https://www.opera.com"
+    },
+    {
+      "name": "360安全浏览器",
+      "aliases": [
+        "360安全浏览器",
+        "360浏览器"
+      ],
+      "url": "https://browser.360.cn"
+    },
+    {
+      "name": "QQ浏览器",
+      "aliases": [
+        "qq浏览器"
+      ],
+      "url": "https://qb.qq.com"
+    },
+    {
+      "name": "Riot Games",
+      "aliases": [
+        "riot",
+        "riot games",
+        "拳头游戏"
+      ],
+      "url": "https://www.riotgames.com"
+    },
+    {
+      "name": "Rockstar Games",
+      "aliases": [
+        "rockstar",
+        "rockstar games"
+      ],
+      "url": "https://www.rockstargames.com"
+    },
+    {
+      "name": "2K Games",
+      "aliases": [
+        "2k games"
+      ],
+      "url": "https://2k.com"
+    },
+    {
+      "name": "CD Projekt Red",
+      "aliases": [
+        "cdpr",
+        "cd projekt red",
+        "波兰蠢驴"
+      ],
+      "url": "https://www.cdprojektred.com"
+    },
+    {
+      "name": "腾讯游戏",
+      "aliases": [
+        "腾讯游戏"
+      ],
+      "url": "https://game.qq.com"
+    },
+    {
+      "name": "网易游戏",
+      "aliases": [
+        "网易游戏"
+      ],
+      "url": "https://game.163.com"
+    },
+    {
+      "name": "游民星空",
+      "aliases": [
+        "游民星空",
+        "gamersky"
+      ],
+      "url": "https://www.gamersky.com"
+    },
+    {
+      "name": "3DM",
+      "aliases": [
+        "3dm",
+        "3dm游戏网"
+      ],
+      "url": "https://www.3dmgame.com"
+    },
+    {
+      "name": "NGA",
+      "aliases": [
+        "nga",
+        "艾泽拉斯国家地理"
+      ],
+      "url": "https://bbs.nga.cn"
+    },
+    {
+      "name": "米游社",
+      "aliases": [
+        "米游社",
+        "miyoushe"
+      ],
+      "url": "https://www.miyoushe.com"
+    },
+    {
+      "name": "SteamDB",
+      "aliases": [
+        "steamdb"
+      ],
+      "url": "https://steamdb.info"
+    },
+    {
+      "name": "央视网",
+      "aliases": [
+        "央视网",
+        "cctv"
+      ],
+      "url": "https://www.cctv.com"
+    },
+    {
+      "name": "人民网",
+      "aliases": [
+        "人民网"
+      ],
+      "url": "https://www.people.com.cn"
+    },
+    {
+      "name": "新华网",
+      "aliases": [
+        "新华网"
+      ],
+      "url": "https://www.xinhuanet.com"
+    },
+    {
+      "name": "澎湃新闻",
+      "aliases": [
+        "澎湃新闻",
+        "澎湃"
+      ],
+      "url": "https://www.thepaper.cn"
+    },
+    {
+      "name": "界面新闻",
+      "aliases": [
+        "界面新闻"
+      ],
+      "url": "https://www.jiemian.com"
+    },
+    {
+      "name": "财新网",
+      "aliases": [
+        "财新网",
+        "财新"
+      ],
+      "url": "https://www.caixin.com"
+    },
+    {
+      "name": "第一财经",
+      "aliases": [
+        "第一财经",
+        "yicai"
+      ],
+      "url": "https://www.yicai.com"
+    },
+    {
+      "name": "36氪",
+      "aliases": [
+        "36氪",
+        "36kr"
+      ],
+      "url": "https://36kr.com"
+    },
+    {
+      "name": "虎嗅网",
+      "aliases": [
+        "虎嗅",
+        "虎嗅网",
+        "huxiu"
+      ],
+      "url": "https://www.huxiu.com"
+    },
+    {
+      "name": "少数派",
+      "aliases": [
+        "少数派",
+        "sspai"
+      ],
+      "url": "https://sspai.com"
+    },
+    {
+      "name": "爱范儿",
+      "aliases": [
+        "爱范儿",
+        "ifanr"
+      ],
+      "url": "https://www.ifanr.com"
+    },
+    {
+      "name": "IT之家",
+      "aliases": [
+        "it之家",
+        "ithome"
+      ],
+      "url": "https://www.ithome.com"
+    },
+    {
+      "name": "中关村在线",
+      "aliases": [
+        "中关村在线",
+        "zol"
+      ],
+      "url": "https://www.zol.com.cn"
+    },
+    {
+      "name": "太平洋电脑网",
+      "aliases": [
+        "太平洋电脑网",
+        "pconline"
+      ],
+      "url": "https://www.pconline.com.cn"
+    },
+    {
+      "name": "快科技",
+      "aliases": [
+        "快科技",
+        "mydrivers"
+      ],
+      "url": "https://www.mydrivers.com"
+    },
+    {
+      "name": "观察者网",
+      "aliases": [
+        "观察者网",
+        "guancha"
+      ],
+      "url": "https://www.guancha.cn"
+    },
+    {
+      "name": "环球网",
+      "aliases": [
+        "环球网",
+        "huanqiu"
+      ],
+      "url": "https://www.huanqiu.com"
+    },
+    {
+      "name": "中国新闻网",
+      "aliases": [
+        "中国新闻网",
+        "中新网"
+      ],
+      "url": "https://www.chinanews.com.cn"
+    },
+    {
+      "name": "光明网",
+      "aliases": [
+        "光明网",
+        "gmw"
+      ],
+      "url": "https://www.gmw.cn"
+    },
+    {
+      "name": "央广网",
+      "aliases": [
+        "央广网",
+        "cnr"
+      ],
+      "url": "https://www.cnr.cn"
+    },
+    {
+      "name": "Mistral",
+      "aliases": [
+        "mistral",
+        "mistral ai"
+      ],
+      "url": "https://mistral.ai"
+    },
+    {
+      "name": "Perplexity",
+      "aliases": [
+        "perplexity"
+      ],
+      "url": "https://www.perplexity.ai"
+    },
+    {
+      "name": "Groq",
+      "aliases": [
+        "groq"
+      ],
+      "url": "https://groq.com"
+    },
+    {
+      "name": "Replicate",
+      "aliases": [
+        "replicate"
+      ],
+      "url": "https://replicate.com"
+    },
+    {
+      "name": "Runway",
+      "aliases": [
+        "runway",
+        "runwayml"
+      ],
+      "url": "https://runwayml.com"
+    },
+    {
+      "name": "Midjourney",
+      "aliases": [
+        "midjourney"
+      ],
+      "url": "https://www.midjourney.com"
+    },
+    {
+      "name": "Suno",
+      "aliases": [
+        "suno"
+      ],
+      "url": "https://suno.com"
+    },
+    {
+      "name": "ElevenLabs",
+      "aliases": [
+        "elevenlabs"
+      ],
+      "url": "https://elevenlabs.io"
+    },
+    {
+      "name": "科大讯飞",
+      "aliases": [
+        "科大讯飞",
+        "讯飞",
+        "iflytek"
+      ],
+      "url": "https://www.iflytek.com"
+    },
+    {
+      "name": "MiniMax",
+      "aliases": [
+        "minimax",
+        "海螺ai"
+      ],
+      "url": "https://www.minimaxi.com"
+    },
+    {
+      "name": "商汤科技",
+      "aliases": [
+        "商汤",
+        "商汤科技",
+        "sensetime"
+      ],
+      "url": "https://www.sensetime.com"
+    },
+    {
+      "name": "索尼",
+      "aliases": [
+        "索尼",
+        "sony"
+      ],
+      "url": "https://www.sony.com"
+    },
+    {
+      "name": "富士",
+      "aliases": [
+        "富士",
+        "fujifilm"
+      ],
+      "url": "https://www.fujifilm.com"
+    },
+    {
+      "name": "佳能",
+      "aliases": [
+        "佳能",
+        "canon"
+      ],
+      "url": "https://www.canon.com.cn"
+    },
+    {
+      "name": "尼康",
+      "aliases": [
+        "尼康",
+        "nikon"
+      ],
+      "url": "https://www.nikon.com.cn"
+    },
+    {
+      "name": "罗技",
+      "aliases": [
+        "罗技",
+        "logitech"
+      ],
+      "url": "https://www.logitech.com"
+    },
+    {
+      "name": "雷蛇",
+      "aliases": [
+        "雷蛇",
+        "razer"
+      ],
+      "url": "https://www.razer.com"
+    },
+    {
+      "name": "赛睿",
+      "aliases": [
+        "赛睿",
+        "steelseries"
+      ],
+      "url": "https://steelseries.com"
+    },
+    {
+      "name": "海盗船",
+      "aliases": [
+        "海盗船",
+        "corsair"
+      ],
+      "url": "https://www.corsair.com"
+    },
+    {
+      "name": "金士顿",
+      "aliases": [
+        "金士顿",
+        "kingston"
+      ],
+      "url": "https://www.kingston.com"
+    },
+    {
+      "name": "西部数据",
+      "aliases": [
+        "西部数据",
+        "西数"
+      ],
+      "url": "https://www.wdc.com"
+    },
+    {
+      "name": "希捷",
+      "aliases": [
+        "希捷",
+        "seagate"
+      ],
+      "url": "https://www.seagate.com"
+    },
+    {
+      "name": "华擎",
+      "aliases": [
+        "华擎",
+        "asrock"
+      ],
+      "url": "https://www.asrock.com"
+    },
+    {
+      "name": "大疆",
+      "aliases": [
+        "大疆",
+        "dji"
+      ],
+      "url": "https://www.dji.com"
+    },
+    {
+      "name": "影石",
+      "aliases": [
+        "影石",
+        "insta360"
+      ],
+      "url": "https://www.insta360.com"
+    },
+    {
+      "name": "GoPro",
+      "aliases": [
+        "gopro"
+      ],
+      "url": "https://gopro.com"
+    },
+    {
+      "name": "漫步者",
+      "aliases": [
+        "漫步者",
+        "edifier"
+      ],
+      "url": "https://www.edifier.com"
+    },
+    {
+      "name": "森海塞尔",
+      "aliases": [
+        "森海塞尔",
+        "sennheiser"
+      ],
+      "url": "https://www.sennheiser.com"
+    },
+    {
+      "name": "Bose",
+      "aliases": [
+        "bose"
+      ],
+      "url": "https://www.bose.com"
+    },
+    {
+      "name": "JBL",
+      "aliases": [
+        "jbl"
+      ],
+      "url": "https://www.jbl.com"
+    },
+    {
+      "name": "铁三角",
+      "aliases": [
+        "铁三角",
+        "audio-technica"
+      ],
+      "url": "https://www.audio-technica.com"
+    },
+    {
+      "name": "安克",
+      "aliases": [
+        "安克",
+        "anker"
+      ],
+      "url": "https://www.anker.com"
+    },
+    {
+      "name": "特斯拉",
+      "aliases": [
+        "特斯拉",
+        "tesla"
+      ],
+      "url": "https://www.tesla.com"
+    },
+    {
+      "name": "比亚迪",
+      "aliases": [
+        "比亚迪",
+        "byd"
+      ],
+      "url": "https://www.byd.com"
+    },
+    {
+      "name": "蔚来",
+      "aliases": [
+        "蔚来",
+        "nio"
+      ],
+      "url": "https://www.nio.com"
+    },
+    {
+      "name": "小鹏汽车",
+      "aliases": [
+        "小鹏",
+        "小鹏汽车",
+        "xpeng"
+      ],
+      "url": "https://www.xiaopeng.com"
+    },
+    {
+      "name": "理想汽车",
+      "aliases": [
+        "理想汽车",
+        "理想"
+      ],
+      "url": "https://www.lixiang.com"
+    },
+    {
+      "name": "极氪",
+      "aliases": [
+        "极氪",
+        "zeekr"
+      ],
+      "url": "https://www.zeekrlife.com"
+    },
+    {
+      "name": "吉利汽车",
+      "aliases": [
+        "吉利",
+        "吉利汽车",
+        "geely"
+      ],
+      "url": "https://www.geely.com"
+    },
+    {
+      "name": "中国银联",
+      "aliases": [
+        "银联",
+        "中国银联",
+        "unionpay"
+      ],
+      "url": "https://www.unionpay.com"
+    },
+    {
+      "name": "交通银行",
+      "aliases": [
+        "交通银行",
+        "交行"
+      ],
+      "url": "https://www.bankcomm.com"
+    },
+    {
+      "name": "中信银行",
+      "aliases": [
+        "中信银行"
+      ],
+      "url": "https://www.citicbank.com"
+    },
+    {
+      "name": "浦发银行",
+      "aliases": [
+        "浦发银行",
+        "浦发"
+      ],
+      "url": "https://www.spdb.com.cn"
+    },
+    {
+      "name": "民生银行",
+      "aliases": [
+        "民生银行"
+      ],
+      "url": "https://www.cmbc.com.cn"
+    },
+    {
+      "name": "光大银行",
+      "aliases": [
+        "光大银行"
+      ],
+      "url": "https://www.cebbank.com"
+    },
+    {
+      "name": "平安集团",
+      "aliases": [
+        "中国平安"
+      ],
+      "url": "https://www.pingan.com"
+    },
+    {
+      "name": "丁香医生",
+      "aliases": [
+        "丁香医生",
+        "丁香园"
+      ],
+      "url": "https://www.dxy.cn"
+    },
+    {
+      "name": "好大夫在线",
+      "aliases": [
+        "好大夫",
+        "好大夫在线"
+      ],
+      "url": "https://www.haodf.com"
+    },
+    {
+      "name": "下厨房",
+      "aliases": [
+        "下厨房",
+        "xiachufang"
+      ],
+      "url": "https://www.xiachufang.com"
+    },
+    {
+      "name": "豆果美食",
+      "aliases": [
+        "豆果美食",
+        "豆果"
+      ],
+      "url": "https://www.douguo.com"
+    },
+    {
+      "name": "墨迹天气",
+      "aliases": [
+        "墨迹天气",
+        "墨迹"
+      ],
+      "url": "https://www.moji.com"
+    },
+    {
+      "name": "图吧工具箱",
+      "aliases": [
+        "图吧工具箱",
+        "tbtool",
+        "图拉丁工具箱"
+      ],
+      "url": "https://www.tbtool.cn"
+    },
+    {
+      "name": "微PE工具箱",
+      "aliases": [
+        "微PE",
+        "微pe工具箱",
+        "wepe"
+      ],
+      "url": "https://www.wepe.com.cn"
+    },
+    {
+      "name": "DiskGenius",
+      "aliases": [
+        "diskgenius",
+        "分区工具"
+      ],
+      "url": "https://www.diskgenius.cn"
+    },
+    {
+      "name": "傲梅分区助手",
+      "aliases": [
+        "分区助手",
+        "傲梅",
+        "aomei"
+      ],
+      "url": "https://www.disktool.cn"
+    },
+    {
+      "name": "CPU-Z",
+      "aliases": [
+        "cpu-z",
+        "cpuz",
+        "hwmonitor"
+      ],
+      "url": "https://www.cpuid.com"
+    },
+    {
+      "name": "GPU-Z",
+      "aliases": [
+        "gpu-z",
+        "gpuz"
+      ],
+      "url": "https://www.techpowerup.com/gpuz/"
+    },
+    {
+      "name": "AIDA64",
+      "aliases": [
+        "aida64",
+        "aida"
+      ],
+      "url": "https://www.aida64.com"
+    },
+    {
+      "name": "HWiNFO",
+      "aliases": [
+        "hwinfo",
+        "hwinfo64"
+      ],
+      "url": "https://www.hwinfo.com"
+    },
+    {
+      "name": "CrystalDiskInfo",
+      "aliases": [
+        "crystaldiskinfo",
+        "cdi",
+        "crystaldiskmark",
+        "cdm"
+      ],
+      "url": "https://crystalmark.info"
+    },
+    {
+      "name": "FurMark",
+      "aliases": [
+        "furmark",
+        "甜甜圈烤机"
+      ],
+      "url": "https://geeks3d.com"
+    },
+    {
+      "name": "Display Driver Uninstaller",
+      "aliases": [
+        "ddu",
+        "display driver uninstaller"
+      ],
+      "url": "https://www.wagnardsoft.com"
+    },
+    {
+      "name": "Rufus",
+      "aliases": [
+        "rufus",
+        "启动盘制作"
+      ],
+      "url": "https://rufus.ie"
+    },
+    {
+      "name": "Ventoy",
+      "aliases": [
+        "ventoy",
+        "多合一启动盘"
+      ],
+      "url": "https://www.ventoy.net"
+    },
+    {
+      "name": "MemTest86",
+      "aliases": [
+        "memtest86",
+        "内存检测"
+      ],
+      "url": "https://www.memtest86.com"
+    },
+    {
+      "name": "Prime95",
+      "aliases": [
+        "prime95",
+        "p95"
+      ],
+      "url": "https://www.mersenne.org"
+    },
+    {
+      "name": "OCCT",
+      "aliases": [
+        "occt",
+        "烤机测试"
+      ],
+      "url": "https://www.ocbase.com"
+    },
+    {
+      "name": "鲁大师",
+      "aliases": [
+        "鲁大师",
+        "ludashi"
+      ],
+      "url": "https://www.ludashi.com"
+    },
+    {
+      "name": "驱动精灵",
+      "aliases": [
+        "驱动精灵",
+        "drivergenius"
+      ],
+      "url": "https://www.drivergenius.com"
+    },
+    {
+      "name": "驱动人生",
+      "aliases": [
+        "驱动人生",
+        "160驱动"
+      ],
+      "url": "https://www.160.com"
+    },
+    {
+      "name": "360驱动大师",
+      "aliases": [
+        "360驱动大师",
+        "360驱动"
+      ],
+      "url": "https://driver.360.cn"
+    },
+    {
+      "name": "Geek Uninstaller",
+      "aliases": [
+        "geek uninstaller",
+        "geek卸载"
+      ],
+      "url": "https://geekuninstaller.com"
+    },
+    {
+      "name": "Revo Uninstaller",
+      "aliases": [
+        "revo uninstaller",
+        "revo卸载"
+      ],
+      "url": "https://www.revouninstaller.com"
+    },
+    {
+      "name": "NTLite",
+      "aliases": [
+        "ntlite",
+        "系统精简"
+      ],
+      "url": "https://www.ntlite.com"
+    },
+    {
+      "name": "火绒",
+      "aliases": [
+        "火绒",
+        "火绒安全",
+        "huorong",
+        "火绒剑"
+      ],
+      "url": "https://www.huorong.cn"
+    },
+    {
+      "name": "腾讯电脑管家",
+      "aliases": [
+        "电脑管家",
+        "腾讯管家"
+      ],
+      "url": "https://guanjia.qq.com"
+    },
+    {
+      "name": "CCleaner",
+      "aliases": [
+        "ccleaner",
+        "清理工具",
+        "speccy"
+      ],
+      "url": "https://www.ccleaner.com"
+    },
+    {
+      "name": "WizTree",
+      "aliases": [
+        "wiztree",
+        "磁盘空间分析"
+      ],
+      "url": "https://diskanalyzer.com"
+    },
+    {
+      "name": "TreeSize",
+      "aliases": [
+        "treesize"
+      ],
+      "url": "https://www.jam-software.com"
+    },
+    {
+      "name": "Bandizip",
+      "aliases": [
+        "bandizip",
+        "bandi"
+      ],
+      "url": "https://www.bandisoft.com"
+    },
+    {
+      "name": "FileZilla",
+      "aliases": [
+        "filezilla",
+        "ftp工具"
+      ],
+      "url": "https://filezilla-project.org"
+    },
+    {
+      "name": "WinSCP",
+      "aliases": [
+        "winscp"
+      ],
+      "url": "https://winscp.net"
+    },
+    {
+      "name": "Beyond Compare",
+      "aliases": [
+        "beyond compare",
+        "文件对比"
+      ],
+      "url": "https://www.scootersoftware.com"
+    },
+    {
+      "name": "Total Commander",
+      "aliases": [
+        "total commander",
+        "tc文件管理"
+      ],
+      "url": "https://www.ghisler.com"
+    },
+    {
+      "name": "Listary",
+      "aliases": [
+        "listary"
+      ],
+      "url": "https://www.listary.com"
+    },
+    {
+      "name": "uTools",
+      "aliases": [
+        "utools",
+        "优工具"
+      ],
+      "url": "https://www.u-tools.cn"
+    },
+    {
+      "name": "Quicker",
+      "aliases": [
+        "quicker",
+        "快捷动作"
+      ],
+      "url": "https://getquicker.net"
+    },
+    {
+      "name": "PotPlayer",
+      "aliases": [
+        "potplayer",
+        "pot播放器"
+      ],
+      "url": "https://potplayer.daum.net"
+    },
+    {
+      "name": "MPV",
+      "aliases": [
+        "mpv播放器",
+        "mpv player"
+      ],
+      "url": "https://mpv.io"
+    },
+    {
+      "name": "foobar2000",
+      "aliases": [
+        "foobar2000",
+        "foobar"
+      ],
+      "url": "https://www.foobar2000.org"
+    },
+    {
+      "name": "AIMP",
+      "aliases": [
+        "aimp播放器",
+        "aimp"
+      ],
+      "url": "https://www.aimp.ru"
+    },
+    {
+      "name": "剪映",
+      "aliases": [
+        "剪映",
+        "剪映专业版",
+        "capcut"
+      ],
+      "url": "https://www.capcut.cn"
+    },
+    {
+      "name": "达芬奇",
+      "aliases": [
+        "达芬奇",
+        "davinci resolve",
+        "达芬奇调色"
+      ],
+      "url": "https://www.blackmagicdesign.com"
+    },
+    {
+      "name": "格式工厂",
+      "aliases": [
+        "格式工厂",
+        "format factory"
+      ],
+      "url": "https://www.pcfreetime.com"
+    },
+    {
+      "name": "HandBrake",
+      "aliases": [
+        "handbrake",
+        "视频压制"
+      ],
+      "url": "https://handbrake.fr"
+    },
+    {
+      "name": "Audacity",
+      "aliases": [
+        "audacity",
+        "音频编辑"
+      ],
+      "url": "https://www.audacityteam.org"
+    },
+    {
+      "name": "K-Lite 解码器",
+      "aliases": [
+        "k-lite",
+        "klite",
+        "解码器合集"
+      ],
+      "url": "https://www.codecguide.com"
+    },
+    {
+      "name": "Internet Download Manager",
+      "aliases": [
+        "idm",
+        "internet download manager"
+      ],
+      "url": "https://www.internetdownloadmanager.com"
+    },
+    {
+      "name": "qBittorrent",
+      "aliases": [
+        "qbittorrent",
+        "qb"
+      ],
+      "url": "https://www.qbittorrent.org"
+    },
+    {
+      "name": "比特彗星",
+      "aliases": [
+        "比特彗星",
+        "bitcomet"
+      ],
+      "url": "https://www.bitcomet.com"
+    },
+    {
+      "name": "Motrix",
+      "aliases": [
+        "motrix"
+      ],
+      "url": "https://motrix.app"
+    },
+    {
+      "name": "Free Download Manager",
+      "aliases": [
+        "fdm",
+        "free download manager"
+      ],
+      "url": "https://www.freedownloadmanager.org"
+    },
+    {
+      "name": "Neat Download Manager",
+      "aliases": [
+        "ndm",
+        "neat download manager"
+      ],
+      "url": "https://www.neatdownloadmanager.com"
+    },
+    {
+      "name": "aria2",
+      "aliases": [
+        "aria2",
+        "aria2c"
+      ],
+      "url": "https://aria2.github.io"
+    },
+    {
+      "name": "Snipaste",
+      "aliases": [
+        "snipaste",
+        "截图贴图"
+      ],
+      "url": "https://www.snipaste.com"
+    },
+    {
+      "name": "ShareX",
+      "aliases": [
+        "sharex"
+      ],
+      "url": "https://getsharex.com"
+    },
+    {
+      "name": "PixPin",
+      "aliases": [
+        "pixpin",
+        "像素贴图"
+      ],
+      "url": "https://pixpin.com"
+    },
+    {
+      "name": "FastStone Capture",
+      "aliases": [
+        "faststone",
+        "faststone capture"
+      ],
+      "url": "https://www.faststone.org"
+    },
+    {
+      "name": "Bandicam",
+      "aliases": [
+        "bandicam",
+        "班迪录屏"
+      ],
+      "url": "https://www.bandicam.com"
+    },
+    {
+      "name": "Fraps",
+      "aliases": [
+        "fraps",
+        "帧数显示"
+      ],
+      "url": "https://fraps.com"
+    },
+    {
+      "name": "Obsidian",
+      "aliases": [
+        "obsidian",
+        "黑曜石笔记"
+      ],
+      "url": "https://obsidian.md"
+    },
+    {
+      "name": "Typora",
+      "aliases": [
+        "typora",
+        "markdown编辑器"
+      ],
+      "url": "https://typora.io"
+    },
+    {
+      "name": "Logseq",
+      "aliases": [
+        "logseq"
+      ],
+      "url": "https://logseq.com"
+    },
+    {
+      "name": "XMind",
+      "aliases": [
+        "xmind",
+        "思维导图"
+      ],
+      "url": "https://xmind.cn"
+    },
+    {
+      "name": "亿图图示",
+      "aliases": [
+        "亿图",
+        "edraw",
+        "亿图图示"
+      ],
+      "url": "https://www.edrawsoft.cn"
+    },
+    {
+      "name": "ProcessOn",
+      "aliases": [
+        "processon",
+        "在线流程图"
+      ],
+      "url": "https://www.processon.com"
+    },
+    {
+      "name": "Eclipse",
+      "aliases": [
+        "eclipse",
+        "eclipse ide"
+      ],
+      "url": "https://www.eclipse.org"
+    },
+    {
+      "name": "Sourcetree",
+      "aliases": [
+        "sourcetree"
+      ],
+      "url": "https://www.sourcetreeapp.com"
+    },
+    {
+      "name": "Maven",
+      "aliases": [
+        "maven",
+        "apache maven"
+      ],
+      "url": "https://maven.apache.org"
+    },
+    {
+      "name": "Gradle",
+      "aliases": [
+        "gradle",
+        "gradle构建"
+      ],
+      "url": "https://gradle.org"
+    },
+    {
+      "name": "Apifox",
+      "aliases": [
+        "apifox",
+        "接口调试"
+      ],
+      "url": "https://apifox.com"
+    },
+    {
+      "name": "Navicat",
+      "aliases": [
+        "navicat",
+        "数据库管理"
+      ],
+      "url": "https://www.navicat.com"
+    },
+    {
+      "name": "DBeaver",
+      "aliases": [
+        "dbeaver"
+      ],
+      "url": "https://dbeaver.io"
+    },
+    {
+      "name": "Xshell",
+      "aliases": [
+        "xshell",
+        "xftp"
+      ],
+      "url": "https://www.netsarang.com"
+    },
+    {
+      "name": "MobaXterm",
+      "aliases": [
+        "mobaxterm",
+        "moba"
+      ],
+      "url": "https://mobaxterm.mobatek.net"
+    },
+    {
+      "name": "FinalShell",
+      "aliases": [
+        "finalshell",
+        "finalshell ssh"
+      ],
+      "url": "https://www.hostbuf.com"
+    },
+    {
+      "name": "Wireshark",
+      "aliases": [
+        "wireshark",
+        "抓包工具"
+      ],
+      "url": "https://www.wireshark.org"
+    },
+    {
+      "name": "Fiddler",
+      "aliases": [
+        "fiddler",
+        "fiddler抓包"
+      ],
+      "url": "https://www.telerik.com/fiddler"
+    },
+    {
+      "name": "Charles",
+      "aliases": [
+        "charles",
+        "charles抓包"
+      ],
+      "url": "https://www.charlesproxy.com"
+    },
+    {
+      "name": "VirtualBox",
+      "aliases": [
+        "virtualbox",
+        "vbox虚拟机"
+      ],
+      "url": "https://www.virtualbox.org"
+    },
+    {
+      "name": "Apache Tomcat",
+      "aliases": [
+        "tomcat",
+        "apache tomcat"
+      ],
+      "url": "https://tomcat.apache.org"
+    },
+    {
+      "name": "Sketch",
+      "aliases": [
+        "sketch",
+        "sketch设计"
+      ],
+      "url": "https://www.sketch.com"
+    },
+    {
+      "name": "Cinema 4D",
+      "aliases": [
+        "c4d",
+        "cinema 4d"
+      ],
+      "url": "https://www.maxon.net"
+    },
+    {
+      "name": "SolidWorks",
+      "aliases": [
+        "solidworks",
+        "sw建模"
+      ],
+      "url": "https://www.solidworks.com"
+    },
+    {
+      "name": "Telegram",
+      "aliases": [
+        "telegram",
+        "tg电报"
+      ],
+      "url": "https://telegram.org"
+    },
+    {
+      "name": "Discord",
+      "aliases": [
+        "discord",
+        "dc语音"
+      ],
+      "url": "https://discord.com"
+    },
+    {
+      "name": "WhatsApp",
+      "aliases": [
+        "whatsapp",
+        "wa"
+      ],
+      "url": "https://www.whatsapp.com"
+    },
+    {
+      "name": "夸克网盘",
+      "aliases": [
+        "夸克网盘",
+        "夸克网盘电脑版"
+      ],
+      "url": "https://pan.quark.cn"
+    },
+    {
+      "name": "115网盘",
+      "aliases": [
+        "115网盘",
+        "115"
+      ],
+      "url": "https://115.com"
+    },
+    {
+      "name": "坚果云",
+      "aliases": [
+        "坚果云",
+        "jianguoyun"
+      ],
+      "url": "https://www.jianguoyun.com"
+    },
+    {
+      "name": "搜狗输入法",
+      "aliases": [
+        "搜狗输入法",
+        "搜狗拼音"
+      ],
+      "url": "https://shurufa.sogou.com"
+    },
+    {
+      "name": "百度输入法",
+      "aliases": [
+        "百度输入法"
+      ],
+      "url": "https://shurufa.baidu.com"
+    },
+    {
+      "name": "讯飞输入法",
+      "aliases": [
+        "讯飞输入法",
+        "讯飞语音输入"
+      ],
+      "url": "https://srf.xunfei.cn"
+    },
+    {
+      "name": "蜻蜓FM",
+      "aliases": [
+        "蜻蜓fm",
+        "蜻蜓"
+      ],
+      "url": "https://www.qtfm.cn"
+    },
+    {
+      "name": "滴滴出行",
+      "aliases": [
+        "滴滴",
+        "滴滴出行"
+      ],
+      "url": "https://www.didiglobal.com"
+    },
+    {
+      "name": "Vivaldi",
+      "aliases": [
+        "vivaldi",
+        "vivaldi浏览器"
+      ],
+      "url": "https://vivaldi.com"
+    },
+    {
+      "name": "WeGame",
+      "aliases": [
+        "wegame",
+        "腾讯游戏平台"
+      ],
+      "url": "https://www.wegame.com.cn"
+    },
+    {
+      "name": "GOG",
+      "aliases": [
+        "gog",
+        "gog平台"
+      ],
+      "url": "https://www.gog.com"
+    },
+    {
+      "name": "网易UU加速器",
+      "aliases": [
+        "网易uu",
+        "uu加速器"
+      ],
+      "url": "https://uu.163.com"
+    },
+    {
+      "name": "迅游加速器",
+      "aliases": [
+        "迅游",
+        "迅游加速器"
+      ],
+      "url": "https://www.xunyou.com"
+    },
+    {
+      "name": "雷神加速器",
+      "aliases": [
+        "雷神加速器",
+        "leigod"
+      ],
+      "url": "https://www.leigod.com"
+    },
+    {
+      "name": "崩坏：星穹铁道",
+      "aliases": [
+        "星穹铁道",
+        "崩铁",
+        "star rail"
+      ],
+      "url": "https://sr.mihoyo.com"
+    },
+    {
+      "name": "黑神话：悟空",
+      "aliases": [
+        "黑神话悟空",
+        "黑神话",
+        "black myth"
+      ],
+      "url": "https://gamesci.cn"
+    },
+    {
+      "name": "永劫无间",
+      "aliases": [
+        "永劫无间",
+        "naraka"
+      ],
+      "url": "https://yjwj.163.com"
+    },
+    {
+      "name": "地下城与勇士",
+      "aliases": [
+        "dnf",
+        "地下城与勇士"
+      ],
+      "url": "https://dnf.qq.com"
+    },
+    {
+      "name": "梦幻西游",
+      "aliases": [
+        "梦幻西游",
+        "mhxy"
+      ],
+      "url": "https://xyq.163.com"
+    },
+    {
+      "name": "ComfyUI",
+      "aliases": [
+        "comfyui",
+        "comfy"
+      ],
+      "url": "https://www.comfy.org"
+    },
+    {
+      "name": "LM Studio",
+      "aliases": [
+        "lm studio",
+        "lmstudio"
+      ],
+      "url": "https://lmstudio.ai"
+    },
+    {
+      "name": "Stable Diffusion",
+      "aliases": [
+        "stable diffusion",
+        "sd绘画",
+        "stability ai"
+      ],
+      "url": "https://stability.ai"
+    },
+    {
+      "name": "IT天空",
+      "aliases": [
+        "it天空",
+        "优启通",
+        "itsk"
+      ],
+      "url": "https://www.itsk.com"
+    },
+    {
+      "name": "QQ输入法",
+      "aliases": [
+        "qq输入法",
+        "qq拼音"
+      ],
+      "url": "https://qq.pinyin.cn"
+    },
+    {
+      "name": "微信输入法",
+      "aliases": [
+        "微信输入法",
+        "wechat input"
+      ],
+      "url": "https://z.weixin.qq.com"
+    },
+    {
+      "name": "SpaceSniffer",
+      "aliases": [
+        "spacesniffer",
+        "空间嗅探"
+      ],
+      "url": "https://www.uderzo.it/main_products/space_sniffer/"
+    }
   ]
 }
